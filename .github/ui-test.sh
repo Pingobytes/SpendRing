@@ -51,7 +51,7 @@ adb shell am start -n $PKG/.MainActivity --ei sr_tab 1
 sleep 2
 adb exec-out screencap -p > $OUT/2b-import-box.png
 cat > plan.json <<'JSON'
-{"pay":1200,"rent":180,"saving":700,"spending":150,"fuelMonthly":160,"bills":[["Rent",390],["Phone",45],["Fuel",160]],"savingsBalance":3000,"savingsDate":"2026-10-20","payAnchor":"2026-09-15","cashbackMin":500,"cashback":40,"extra":{"2026-11-10":200},"lumps":[["2027-07-25",1500,"Tax refund"]]}
+{"pay":2000,"rent":600,"saving":400,"spending":300,"fuelMonthly":100,"bills":[["Rent",1300],["Phone",30],["Fuel",100]],"savingsBalance":5000,"savingsDate":"2026-10-20","payAnchor":"2026-09-17","cashbackMin":400,"cashback":20,"extra":{"2026-11-12":100},"lumps":[["2027-07-25",500,"Sample bonus"]]}
 JSON
 adb push plan.json /data/local/tmp/plan.json
 adb shell "am start -n $PKG/.MainActivity --es sr_plan \"\$(cat /data/local/tmp/plan.json)\""
