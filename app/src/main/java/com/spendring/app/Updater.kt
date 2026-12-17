@@ -20,7 +20,7 @@ import org.json.JSONObject
  * same key. This is the only thing the app ever goes online for; no money data is sent.
  */
 object Updater {
-    private const val REPO = "Crayzewastaken/SpendRing"
+    private const val REPO = "Pingobytes/SpendRing"
 
     data class Release(val build: Int, val url: String)
 
