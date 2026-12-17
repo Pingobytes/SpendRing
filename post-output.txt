@@ -1,0 +1,25 @@
+posting:
+  Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE)
+recorded via: su 2000
+posting:
+  Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE)
+    NotificationRecord(0x0fece6e5: pkg=com.android.shell user=UserHandle{0} id=2147483647 tag=ranker_group importance=3 key=0|com.android.shell|2147483647|ranker_group|2000|ranker_group: Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x700 color=0x00000000 groupKey=ranker_group vis=PRIVATE))
+      icon=Icon(typ=RESOURCE pkg=android id=0x01080077)
+    NotificationRecord(0x05d68c6b: pkg=com.android.shell user=UserHandle{0} id=2020 tag=sum1 importance=3 key=0|com.android.shell|2020|sum1|2000: Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE))
+      icon=Icon(typ=RESOURCE pkg=android id=0x01080077)
+      key=0|com.android.shell|2020|sum1|2000
+    NotificationRecord(0x00e493c8: pkg=com.android.shell user=UserHandle{0} id=2020 tag=coles1 importance=3 key=0|com.android.shell|2020|coles1|2000: Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE))
+      icon=Icon(typ=RESOURCE pkg=android id=0x01080077)
+      key=0|com.android.shell|2020|coles1|2000
+    NotificationRecord(0x07130386: pkg=com.spendring.app user=UserHandle{0} id=7001 tag=null importance=2 key=0|com.spendring.app|7001|null|10141: Notification(channel=purchases shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x10 color=0xff7a9bff vis=PRIVATE))
+      icon=Icon(typ=RESOURCE pkg=com.spendring.app id=0x0108004a)
+    NotificationRecord(0x067a0d9d: pkg=android user=UserHandle{-1} id=2147483647 tag=ranker_group importance=2 key=-1|android|2147483647|ranker_group|1000|ranker_group: Notification(channel=DEVELOPER shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x702 color=0x00000000 groupKey=ranker_group vis=PRIVATE))
+      icon=Icon(typ=RESOURCE pkg=android id=0x01080864)
+    NotificationRecord(0x0f761de3: pkg=android user=UserHandle{-1} id=55 tag=null importance=2 key=-1|android|55|null|1000: Notification(channel=DEVELOPER shortcut=null contentView=null vibrate=null sound=null tick defaults=0x0 flags=0x802 color=0x00000000 vis=PUBLIC))
+      icon=Icon(typ=RESOURCE pkg=android id=0x01080864)
+    NotificationRecord(0x02f813e0: pkg=android user=UserHandle{-1} id=19 tag=null importance=2 key=-1|android|19|null|1000: Notification(channel=PHYSICAL_KEYBOARD shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x810 color=0x00000000 vis=PRIVATE))
+      icon=Icon(typ=RESOURCE pkg=android id=0x0108054f)
+  mSoundNotificationKey=0|com.android.shell|2020|sum1|2000
+      automaticRules=ZenRule[id=EVENTS_DEFAULT_RULE,state=STATE_FALSE,enabled=FALSE,snoozing=false,name=Event,zenMode=ZEN_MODE_IMPORTANT_INTERRUPTIONS,conditionId=condition://android/event?userId=-10000&calendar=&reply=1,pkg=android,component=ComponentInfo{android/com.android.server.notification.EventConditionProvider},configActivity=null,creationTime=0,enabler=null,zenPolicy=null,modified=false,condition=Condition[state=STATE_FALSE,id=condition://android/event?userId=-10000&calendar=&reply=1,summary=...,line1=...,line2=...,icon=0,flags=2]]
+                     ZenRule[id=EVERY_NIGHT_DEFAULT_RULE,state=STATE_FALSE,enabled=FALSE,snoozing=false,name=Sleeping,zenMode=ZEN_MODE_IMPORTANT_INTERRUPTIONS,conditionId=condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true,pkg=android,component=ComponentInfo{android/com.android.server.notification.ScheduleConditionProvider},configActivity=null,creationTime=0,enabler=null,zenPolicy=null,modified=false,condition=Condition[state=STATE_FALSE,id=condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true,summary=...,line1=...,line2=...,icon=0,flags=2]]
+      automaticRules=ZenRule[id=EVENTS_DEFAULT_RULE,state=STATE_FALSE,enabled=FALSE,snoozing=false,name=Event,zenMode=ZEN_MODE_IMPORTANT_INTERRUPTIONS,conditionId=condition://android/event?userId=-10000&calendar=&reply=1,pkg=android,component=ComponentInfo{android/com.android.server.notification.EventConditionProvider},configActivity=null,creationTime=0,enabler=null,zenPolicy=null,modified=false,condition=Condition[state=STATE_FALSE,id=condition://android/event?userId=-10000&calendar=&reply=1,summary=...,line1=...,line2=...,icon=0,flags=2]]

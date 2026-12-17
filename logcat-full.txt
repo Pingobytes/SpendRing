@@ -1,0 +1,1049 @@
+--------- beginning of system
+12-17 07:33:41.804   503  1858 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10141; state: DISABLED
+12-17 07:33:41.804   503  1858 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10141; state: DISABLED
+12-17 07:33:41.804   503  1858 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10141; state: DISABLED
+12-17 07:33:41.804   503  1858 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10141; state: DISABLED
+12-17 07:33:41.805   503  1858 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10141; state: DISABLED
+12-17 07:33:41.805   503  1858 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10141; state: DISABLED
+12-17 07:33:41.805   503  1858 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10141; state: DISABLED
+12-17 07:33:41.805   503  1858 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10141; state: DISABLED
+12-17 07:33:41.806   503  1858 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10141; state: DISABLED
+12-17 07:33:41.806   503  1858 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10141; state: DISABLED
+12-17 07:33:41.806   503  1858 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10141; state: DISABLED
+12-17 07:33:41.806   503  1858 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10141; state: DISABLED
+12-17 07:33:41.806   503  1858 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10141; state: DISABLED
+12-17 07:33:41.807   503  1858 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10141; state: DISABLED
+12-17 07:33:41.807   503  1858 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10141; state: DISABLED
+12-17 07:33:41.807   503  1858 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10141; state: DISABLED
+12-17 07:33:41.807   503  1858 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10141; state: ENABLED
+12-17 07:33:41.809   503  1858 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10141; state: DISABLED
+12-17 07:33:41.810   503  1858 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10141; state: DISABLED
+12-17 07:33:41.811   503  1858 V SplashScreenExceptionList: SplashScreen checking exception for package com.spendring.app (target sdk:35) -> false
+12-17 07:33:41.811   503  1858 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10141; state: ENABLED
+12-17 07:33:41.811   503  1858 I ActivityTaskManager: Add Task{580484d #8 type=standard A=10141:com.spendring.app} to hidden list because adding Task{cdfa9a6 #9 type=standard A=10141:com.spendring.app}
+--------- beginning of main
+12-17 07:33:41.813   797   855 D SplashScreenView: Build android.window.SplashScreenView{f8d0cc3 V.E...... ......ID 0,0-0,0}
+12-17 07:33:41.813   797   855 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 07:33:41.813   797   855 D SplashScreenView: Branding: view: android.view.View{ac40940 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 07:33:41.813   503  1858 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+12-17 07:33:41.814   503   525 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10141; state: DISABLED
+12-17 07:33:41.814   503   525 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10141; state: DISABLED
+12-17 07:33:41.814   503   525 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10141; state: DISABLED
+12-17 07:33:41.814   503   525 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10141; state: ENABLED
+12-17 07:33:41.815   503   533 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10141; state: ENABLED
+12-17 07:33:41.841   325   325 D Zygote  : Forked child process 2485
+12-17 07:33:41.844   503   533 I ActivityManager: Start proc 2485:com.spendring.app/u0a141 for next-top-activity {com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:41.854   503   870 D CoreBackPreview: Window{44cba32 u0 Splash Screen com.spendring.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@46a8539, mPriority=0, mIsAnimationCallback=false}
+12-17 07:33:41.887  2485  2485 I m.spendring.app: Late-enabling -Xcheck:jni
+12-17 07:33:41.922  2485  2485 I m.spendring.app: Using CollectorTypeCC GC.
+12-17 07:33:41.923  2485  2485 W m.spendring.app: Unexpected CPU variant for x86: x86_64.
+12-17 07:33:41.923  2485  2485 W m.spendring.app: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 07:33:41.946   386   393 W GpuWork : Failed to attach bpf program to power/gpu_work_period tracepoint [2(No such file or directory)]
+12-17 07:33:42.020  2039  2046 I adbd    : jdwp connection from 2485
+12-17 07:33:42.038  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10141; state: ENABLED
+12-17 07:33:42.038  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10141; state: ENABLED
+12-17 07:33:42.045  2485  2485 W ziparchive: Unable to open '/data/app/~~FvnEvJTfl6JLWBO2xII2iw==/com.spendring.app-lzozGl3k4vOyWqhzmVCvqQ==/base.dm': No such file or directory
+12-17 07:33:42.045  2485  2485 W ziparchive: Unable to open '/data/app/~~FvnEvJTfl6JLWBO2xII2iw==/com.spendring.app-lzozGl3k4vOyWqhzmVCvqQ==/base.dm': No such file or directory
+12-17 07:33:42.070  2485  2485 D nativeloader: Configuring clns-6 for other apk /data/app/~~FvnEvJTfl6JLWBO2xII2iw==/com.spendring.app-lzozGl3k4vOyWqhzmVCvqQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~FvnEvJTfl6JLWBO2xII2iw==/com.spendring.app-lzozGl3k4vOyWqhzmVCvqQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.spendring.app
+12-17 07:33:42.076  2485  2485 V GraphicsEnvironment: Currently set values for:
+12-17 07:33:42.076  2485  2485 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-17 07:33:42.076  2485  2485 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-17 07:33:42.077  2485  2485 V GraphicsEnvironment: ANGLE GameManagerService for com.spendring.app: false
+12-17 07:33:42.077  2485  2485 V GraphicsEnvironment: com.spendring.app is not listed in per-application setting
+12-17 07:33:42.077  2485  2485 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-17 07:33:42.080   503   571 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10141. pid: 2485
+12-17 07:33:42.132  1046  1046 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-17 07:33:42.156  2485  2504 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-17 07:33:42.157  2485  2504 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-17 07:33:42.159  2485  2504 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-17 07:33:42.162   797   832 V WindowManagerShell: onTransitionReady android.os.BinderProxy@d3b4527: {id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@8e9c617} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0xb1c058 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@2ae8a04} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x59e5b1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-17 07:33:42.162   797   832 V WindowManagerShell: Playing animation for (#9)android.os.BinderProxy@d3b4527@0
+12-17 07:33:42.162   797   832 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@9c75073
+12-17 07:33:42.162   797   832 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@527b30
+12-17 07:33:42.162   797   832 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@bc743a9
+12-17 07:33:42.162   797   832 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@82b7d2e
+12-17 07:33:42.163   797   832 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-17 07:33:42.163   797   832 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@a3c80cf
+12-17 07:33:42.163   797   832 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@a1c1a5c
+12-17 07:33:42.163   797   832 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@d277165
+12-17 07:33:42.163   797   832 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@8e9c617} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0xb1c058 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@2ae8a04} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x59e5b1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-17 07:33:42.163   797   832 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6049936, appThread = android.app.IApplicationThread$Stub$Proxy@c67e037, debugName = QuickstepLaunchHome }}
+12-17 07:33:42.163   797   832 V WindowManagerShell:  Delegate animation for #9 to null
+12-17 07:33:42.163   797   832 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@97e8048
+12-17 07:33:42.163   797   832 V WindowManagerShell: start default transition animation, info = {id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@8e9c617} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0xb1c058 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@2ae8a04} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x59e5b1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-17 07:33:42.163   797   832 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@dbaacb3 animAttr=0xb type=CLOSE isEntrance=false
+12-17 07:33:42.166   503   522 V WindowManager: Sent Transition #9 createdAt=12-17 07:33:41.532 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.spendring.app/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.spendring.app/com.spendring.app.MainActivity} numActivities=0 lastActiveTime=36175 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{61e685b Task{580484d #8 type=standard A=10141:com.spendring.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-17 07:33:42.166   503   522 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-17 07:33:42.166   503   522 V WindowManager:     info={id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{402b0d7 Task{cdfa9a6 #9 type=standard A=10141:com.spendring.app}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0x5c07818 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{61e685b Task{580484d #8 type=standard A=10141:com.spendring.app}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0xe5d973f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-17 07:33:42.166   503  1858 W WindowManager: Failed to deliver inset control state change to w=Window{10ed6ca u0 com.spendring.app/com.spendring.app.MainActivity EXITING}
+12-17 07:33:42.166   503  1858 W WindowManager: android.os.DeadObjectException
+12-17 07:33:42.166   503  1858 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.continueLayout(WindowSurfacePlacer.java:97)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.ActivityTaskManagerService.continueWindowLayout(ActivityTaskManagerService.java:4660)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.ActivityRecord.activityPaused(ActivityRecord.java:6353)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.ActivityClientController.activityPaused(ActivityClientController.java:216)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at android.app.IActivityClientController$Stub.onTransact(IActivityClientController.java:663)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at com.android.server.wm.ActivityClientController.onTransact(ActivityClientController.java:153)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-17 07:33:42.166   503  1858 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-17 07:33:42.194   797   832 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@35eba5 animAttr=0xa type=CLOSE isEntrance=true
+12-17 07:33:42.195   797   832 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@97e8048
+12-17 07:33:42.195   797   832 W Looper  : Slow dispatch took 33ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@5c1ef88 m=0
+12-17 07:33:42.205   797   832 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#9)android.os.BinderProxy@d3b4527@0
+12-17 07:33:42.206   503   517 W WindowManager: Exception thrown during dispatchAppVisibility Window{10ed6ca u0 com.spendring.app/com.spendring.app.MainActivity EXITING}
+12-17 07:33:42.206   503   517 W WindowManager: android.os.DeadObjectException
+12-17 07:33:42.206   503   517 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-17 07:33:42.206   503   517 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-17 07:33:42.206   503   517 W WindowManager: 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:546)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3271)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1221)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:409)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6946)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.ActivityRecord.postApplyAnimation(ActivityRecord.java:5637)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5580)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1151)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+12-17 07:33:42.206   503   517 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+12-17 07:33:42.206   503   517 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+12-17 07:33:42.206   503   517 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-17 07:33:42.206   503   517 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-17 07:33:42.206   503   517 I Process : Sending signal. PID: 2369 SIG: 9
+12-17 07:33:42.209   503   517 W WindowManager: Failed to deliver inset control state change to w=Window{10ed6ca u0 com.spendring.app/com.spendring.app.MainActivity EXITING}
+12-17 07:33:42.209   503   517 W WindowManager: android.os.DeadObjectException
+12-17 07:33:42.209   503   517 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-17 07:33:42.209   503   517 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-17 07:33:42.209   503   517 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowState.setupWindowForRemoveOnExit(WindowState.java:2538)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowState.removeIfPossible(WindowState.java:2498)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowToken.removeAllWindowsIfPossible(WindowToken.java:249)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.ActivityRecord.removeIfPossible(ActivityRecord.java:4259)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.ActivityRecord.handleCompleteDeferredRemoval(ActivityRecord.java:4266)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.TaskFragment.handleCompleteDeferredRemoval(TaskFragment.java:2844)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowContainer.handleCompleteDeferredRemoval(WindowContainer.java:1396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.DisplayContent.handleCompleteDeferredRemoval(DisplayContent.java:3382)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1322)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+12-17 07:33:42.209   503   517 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+12-17 07:33:42.209   503   517 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+12-17 07:33:42.209   503   517 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-17 07:33:42.209   503   517 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-17 07:33:42.211   503   525 W ActivityManager: setHasOverlayUi called on unknown pid: 2369
+12-17 07:33:42.211   503   522 V WindowManager: Finish Transition #9: created at 12-17 07:33:41.532 collect-started=0.023ms request-sent=0.091ms started=7.911ms ready=612.23ms sent=629.385ms finished=673.319ms
+12-17 07:33:42.220   797   832 V WindowManagerShell: Track 0 became idle
+12-17 07:33:42.220   797   832 V WindowManagerShell: All active transition animations finished
+12-17 07:33:42.237   388   388 E BpTransactionCompletedListener: Failed to transact (-32)
+12-17 07:33:42.258  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10141; state: ENABLED
+12-17 07:33:42.275  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10141; state: ENABLED
+12-17 07:33:42.310   797   810 I ndroid.systemui: NativeAlloc concurrent copying GC freed 195992(10MB) AllocSpace objects, 7(876KB) LOS objects, 49% free, 13MB/26MB, paused 46us,63us total 141.031ms
+12-17 07:33:42.336   503   524 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+12-17 07:33:42.345   503  2507 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 07:33:42.449  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10141; state: DISABLED
+12-17 07:33:42.451  2485  2485 W OpenGLRenderer: Unknown dataspace 0
+12-17 07:33:42.473  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:42.477   324  2510 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10141 0}
+12-17 07:33:42.477   324  2511 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 07:33:42.477   324  2511 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76a6713af1d0
+12-17 07:33:42.478   324  2511 I resolv  : doQuery: rcode=0, ancount=0, return value=116
+12-17 07:33:42.485  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:42.487   324  2512 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 07:33:42.487   324  2512 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76a7f13ab530
+12-17 07:33:42.487   324  2512 I resolv  : doQuery: rcode=0, ancount=1, return value=48
+12-17 07:33:42.489  2485  2508 D TrafficStats: tagSocket(78) with statsTag=0xffffffff, statsUid=-1
+12-17 07:33:42.492   503   870 D CoreBackPreview: Window{3962d51 u0 com.spendring.app/com.spendring.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2f966b7, mPriority=0, mIsAnimationCallback=false}
+12-17 07:33:42.529  2485  2503 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 07:33:42.544   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:33:42.544  2485  2503 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+12-17 07:33:42.740     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:33:42.915  1046  1088 I ImeTracker: com.android.launcher3:d4b0d399: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 07:33:42.915  1046  1088 I ImeTracker: com.android.launcher3:d4b0d399: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-17 07:33:42.918   503   522 W ziparchive: Unable to open '/data/app/~~FvnEvJTfl6JLWBO2xII2iw==/com.spendring.app-lzozGl3k4vOyWqhzmVCvqQ==/base.dm': No such file or directory
+12-17 07:33:42.919   503   522 I ActivityTaskManager: Displayed com.spendring.app/.MainActivity for user 0: +1s114ms
+12-17 07:33:42.934   503   870 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10141; state: ENABLED
+12-17 07:33:42.934   503   870 I ImeTracker: com.spendring.app:4885926b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 07:33:42.934   503   870 I ImeTracker: com.spendring.app:4885926b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 07:33:42.936   797   854 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ea9b21f
+12-17 07:33:42.938   503   870 D CoreBackPreview: Window{44cba32 u0 Splash Screen com.spendring.app EXITING}: Setting back callback null
+12-17 07:33:42.938   503  1841 W InputManager-JNI: Input channel object '44cba32 Splash Screen com.spendring.app (client)' was disposed without first being removed with the input manager!
+12-17 07:33:43.152   503   586 D ActivityManager: freezing 1281 com.android.cellbroadcastreceiver
+12-17 07:33:43.628   503   586 D ActivityManager: freezing 1573 com.android.carrierdefaultapp
+12-17 07:33:43.690   503   586 D ActivityManager: freezing 1601 com.android.printspooler
+12-17 07:33:43.756   503   586 D ActivityManager: freezing 1769 com.android.quicksearchbox
+12-17 07:33:44.077  2485  2503 D EGL_emulation: app_time_stats: avg=399.30ms min=34.63ms max=1114.66ms count=3
+12-17 07:33:44.283   503   870 W OverlayManager: service 'idmap' died
+12-17 07:33:44.479     0     0 I init    : Sending signal 9 to service 'idmap2d' (pid 439) process group...
+12-17 07:33:44.486     0     0 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 439 in 5ms
+12-17 07:33:44.497     0     0 I init    : Control message: Processed ctl.stop for 'idmap2d' from pid: 503 (system_server)
+12-17 07:33:44.499     0     0 I init    : Service 'idmap2d' (pid 439) received signal 9
+12-17 07:33:44.458   503   556 I AppsFilter: interaction: PackageSetting{b03edec com.spendring.app/10141} -> PackageSetting{3b265b5 com.android.rkpdapp/10126} BLOCKED
+12-17 07:33:44.465  1007  1007 D CarrierSvcBindHelper: onPackageModified: com.android.messaging
+12-17 07:33:44.467   981   981 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 07:33:44.467  1046  1046 D b/267448330: provider: ComponentInfo{com.android.quicksearchbox/com.android.quicksearchbox.SearchWidgetProvider}, paddedSizes: [382.09525x131.42857, 382.09525x131.42857, 684.9524x61.333332, 684.9524x61.333332], getMinMaxSizes: Rect(382, 61 - 684, 131)
+12-17 07:33:44.468  1007  1007 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 07:33:44.470   503   599 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 07:33:44.474   981   981 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 07:33:44.476   503   599 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 07:33:44.480   503   531 W VoiceInteractionManager: no available voice recognition services found for user 0
+12-17 07:33:44.482   503   531 W VoiceInteractionManager: no available voice recognition services found for user 0
+12-17 07:33:44.482   981   981 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 07:33:44.483   797   866 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 07:33:44.485   799  2374 I PermissionControllerServiceImpl: Updating user sensitive for uid 10108
+12-17 07:33:44.485   799  2374 I PermissionControllerServiceImpl: Updating user sensitive for uid 10058
+12-17 07:33:44.485   799  2374 I PermissionControllerServiceImpl: Updating user sensitive for uid 10126
+12-17 07:33:44.485   981   981 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 07:33:44.486   981   981 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 07:33:44.489   981   981 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 07:33:44.494   797   797 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 07:33:44.494   797   797 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 07:33:44.495   797   797 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 07:33:44.499  1007  1007 D CarrierSvcBindHelper: onPackageModified: com.android.statementservice
+12-17 07:33:44.499  1007  1275 D ImsResolver: maybeAddedImsService, packageName: com.android.messaging
+12-17 07:33:44.500  1007  1007 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 07:33:44.500   503   599 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 07:33:44.504   797   866 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-17 07:33:44.505   503   531 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.messaging/com.android.messaging.widget.BugleWidgetProvider} won't be persisted.
+12-17 07:33:44.505   503   531 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.messaging/com.android.messaging.widget.WidgetConversationProvider} won't be persisted.
+12-17 07:33:44.505   797   866 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-17 07:33:44.506   797   866 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 07:33:44.506   797   866 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-17 07:33:44.507   797   866 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-17 07:33:44.508   503   531 W VoiceInteractionManager: no available voice recognition services found for user 0
+12-17 07:33:44.509   797   866 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-17 07:33:44.509   797   866 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-17 07:33:44.509   797   866 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-17 07:33:44.509   797   866 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-17 07:33:44.510   797   866 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-17 07:33:44.510   797   866 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 07:33:44.512  1007  1275 D ImsResolver: maybeAddedImsService, packageName: com.android.statementservice
+12-17 07:33:44.512  1007  1007 D CarrierSvcBindHelper: onPackageModified: com.android.rkpdapp
+12-17 07:33:44.512  1007  1007 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 07:33:44.517  1007  1275 D ImsResolver: maybeAddedImsService, packageName: com.android.rkpdapp
+12-17 07:33:44.671   503   524 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+12-17 07:33:44.875  2525  2525 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:33:44.875  2525  2525 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:33:44.886   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:33:44.887  2525  2526 I Gralloc4: mapper 4.x is not supported
+12-17 07:33:45.083     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:33:45.091   503  1650 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:45.093   797   819 D KeyguardService: setOccluded(false)
+12-17 07:33:45.093   797   819 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:45.093   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:45.093   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:45.094  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.104  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.105  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.109  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.109  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.118  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.118  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.121  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.121  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:45.135  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741824
+12-17 07:33:45.136  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741825
+12-17 07:33:45.292  2485  2503 D EGL_emulation: app_time_stats: avg=98.95ms min=18.95ms max=860.88ms count=12
+12-17 07:33:45.834   503  1888 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-17 07:33:46.436   503   586 D ActivityManager: freezing 1824 com.android.externalstorage
+12-17 07:33:46.498  1009  1021 W ndroid.settings: Cleared Reference was only reachable from finalizer (only reported once)
+12-17 07:33:46.717  2485  2503 D EGL_emulation: app_time_stats: avg=711.34ms min=18.44ms max=1404.24ms count=2
+12-17 07:33:47.162  2540  2540 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:33:47.162  2540  2540 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:33:47.167  1393  1407 D StrictMode: StrictMode policy violation: android.os.strictmode.SqliteObjectLeakedViolation: Finalizing a Cursor that has not been deactivated or closed. database = /data/user/0/com.android.providers.contacts/databases/contacts2.db, table = raw_contacts, query = SELECT contacts_view._id AS _id, contacts_view.display_name AS display_name, contacts_view.photo_thumb_uri AS photo_thumb_uri, data1 AS number, data2 AS type, data3 AS label, contacts_view.lookup AS lookup FROM raw_contacts JOIN view_contacts as contacts_view ON (contacts_view._id = raw_contacts.contact_id) JOIN (SELECT data_id,normalized_number FROM phone_lookup WHERE (phone_lookup.min_match = '7654321')) AS lookup ON lookup.data_id=data._id JOIN data ON data.raw_contact_id=raw_contacts._id WHERE (PHONE_NUMBERS_EQUAL(data.data1, '+15551234567', 0, 7)) ORDER BY  length(lookup.normalized_number) DESC
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at android.os.StrictMode.onSqliteObjectLeaked(StrictMode.java:2222)
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at android.database.sqlite.SQLiteCursor.finalize(SQLiteCursor.java:282)
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:339)
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:324)
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:300)
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at java.lang.Daemons$Daemon.run(Daemons.java:145)
+12-17 07:33:47.167  1393  1407 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 07:33:47.168  1393  1407 D StrictMode: StrictMode policy violation: android.os.strictmode.LeakedClosableViolation: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.os.StrictMode$AndroidCloseGuardReporter.report(StrictMode.java:1994)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at dalvik.system.CloseGuard.warnIfOpen(CloseGuard.java:336)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.AbstractCursor.finalize(AbstractCursor.java:531)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.sqlite.SQLiteCursor.finalize(SQLiteCursor.java:291)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:339)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:324)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:300)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at java.lang.Daemons$Daemon.run(Daemons.java:145)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 07:33:47.168  1393  1407 D StrictMode: Caused by: java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not called
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.AbstractCursor.<init>(AbstractCursor.java:227)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.AbstractWindowedCursor.<init>(AbstractWindowedCursor.java:39)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.sqlite.SQLiteCursor.<init>(SQLiteCursor.java:98)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.sqlite.SQLiteDirectCursorDriver.query(SQLiteDirectCursorDriver.java:52)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.sqlite.SQLiteDatabase.rawQueryWithFactory(SQLiteDatabase.java:1714)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.database.sqlite.SQLiteQueryBuilder.query(SQLiteQueryBuilder.java:592)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.doQuery(ContactsProvider2.java:7543)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLocal(ContactsProvider2.java:7249)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryCorpLookupIfNecessary(ContactsProvider2.java:7728)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLookupEnterprise(ContactsProvider2.java:7867)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryPhoneLookupEnterprise(ContactsProvider2.java:7838)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLocal(ContactsProvider2.java:7172)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryDirectoryIfNecessary(ContactsProvider2.java:5883)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryInternal(ContactsProvider2.java:5728)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.query(ContactsProvider2.java:5673)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-17 07:33:47.168  1393  1407 D StrictMode: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-17 07:33:47.178   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:33:47.178  2540  2541 I Gralloc4: mapper 4.x is not supported
+12-17 07:33:47.371     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:33:47.182   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10141; state: DISABLED
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10141; state: DISABLED
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10141; state: DISABLED
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10141; state: DISABLED
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10141; state: DISABLED
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10141; state: DISABLED
+12-17 07:33:47.398   503  2047 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10141; state: DISABLED
+12-17 07:33:47.399   503  2047 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10141; state: ENABLED
+12-17 07:33:47.400   503  2047 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10141; state: ENABLED
+12-17 07:33:47.407   503   523 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-17 07:33:47.408   503  1650 D AutofillManagerServiceImpl: Reset component for user 0:null
+12-17 07:33:47.408   503  2047 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:47.408   797  1911 D KeyguardService: setOccluded(false)
+12-17 07:33:47.408   797  1911 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:47.408   503   503 D OomAdjuster: Not killing cached processes
+12-17 07:33:47.409   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:47.410   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:47.427  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:47.427  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:33:47.559   154   927 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-17 07:33:47.568  1431  1441 W putmethod.latin: Cleared Reference was only reachable from finalizer (only reported once)
+12-17 07:33:47.785  1519  1519 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-17 07:33:48.033   503  1650 D WifiNl80211Manager: Scan result ready event
+12-17 07:33:48.033   503  1650 D WifiNative: Scan result ready event
+12-17 07:33:48.345   503   766 I SdkSandboxManager: Reconciling sdk data package directories for 0
+12-17 07:33:49.426   503   709 I ConditionProviders:  Allowing condition provider com.spendring.app/com.spendring.app.WalletListener (userSet: true)
+12-17 07:33:49.427   503   709 I NotificationListeners:  Allowing notification listener com.spendring.app/com.spendring.app.WalletListener (userSet: true)
+12-17 07:33:49.427   503   709 V NotificationListeners: enabling notification listener for 0: ComponentInfo{com.spendring.app/com.spendring.app.WalletListener}
+12-17 07:33:49.427   503   709 V NotificationListeners: binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.spendring.app/.WalletListener (has extras) }
+12-17 07:33:49.430   503   503 V NotificationListeners: 0 notification listener service connected: ComponentInfo{com.spendring.app/com.spendring.app.WalletListener}
+12-17 07:33:49.659   797   797 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:33:50.092   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:33:52.410   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:33:52.449   797  1911 D KeyguardService: setOccluded(false)
+12-17 07:33:52.449   797  1911 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:52.449   503  2461 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:52.449   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:52.450   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:52.471  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10141; state: ENABLED
+12-17 07:33:52.647  2485  2503 D EGL_emulation: app_time_stats: avg=536.77ms min=27.86ms max=5070.08ms count=11
+12-17 07:33:52.651   503   525 D OomAdjuster: Not killing cached processes
+12-17 07:33:52.675   503   503 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-17 07:33:52.696   797   871 D EGL_emulation: app_time_stats: avg=2266.02ms min=16.15ms max=16794.34ms count=8
+12-17 07:33:53.189   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:33:53.673   797   819 D KeyguardService: setOccluded(false)
+12-17 07:33:53.673   797   819 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:53.673   503   870 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:53.673   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:53.673   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:53.854  2485  2503 D EGL_emulation: app_time_stats: avg=1207.02ms min=1207.02ms max=1207.02ms count=1
+12-17 07:33:53.896   797   871 D EGL_emulation: app_time_stats: avg=399.98ms min=21.22ms max=1128.85ms count=3
+12-17 07:33:54.895   797   821 D KeyguardService: setOccluded(false)
+12-17 07:33:54.895   503  2574 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:54.895   797   821 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:54.896   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:54.898   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:54.899  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10141; state: ENABLED
+12-17 07:33:55.107  2485  2503 D EGL_emulation: app_time_stats: avg=1252.33ms min=1252.33ms max=1252.33ms count=1
+12-17 07:33:55.144   797   871 D EGL_emulation: app_time_stats: avg=624.36ms min=63.54ms max=1185.18ms count=2
+12-17 07:33:56.123   797  2307 D KeyguardService: setOccluded(false)
+12-17 07:33:56.123   503   885 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:56.123   797  2307 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:56.123   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:56.123   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:56.193   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:33:56.321  2485  2503 D EGL_emulation: app_time_stats: avg=1214.24ms min=1214.24ms max=1214.24ms count=1
+12-17 07:33:56.362   797   871 D EGL_emulation: app_time_stats: avg=608.44ms min=32.65ms max=1184.22ms count=2
+12-17 07:33:57.351   503   885 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:57.351   797  2307 D KeyguardService: setOccluded(false)
+12-17 07:33:57.351   797  2307 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:57.351   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:57.352   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:57.449   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:33:57.563  2485  2503 D EGL_emulation: app_time_stats: avg=1241.16ms min=1241.16ms max=1241.16ms count=1
+12-17 07:33:57.588   797   871 D EGL_emulation: app_time_stats: avg=613.04ms min=47.68ms max=1178.40ms count=2
+12-17 07:33:58.574   797   945 D KeyguardService: setOccluded(false)
+12-17 07:33:58.574   797   945 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:58.574   503  2594 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:58.575   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:58.576   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:58.674   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:33:58.721   503   586 D ActivityManager: freezing 1519 com.android.documentsui
+12-17 07:33:58.785  2485  2503 D EGL_emulation: app_time_stats: avg=1220.52ms min=1220.52ms max=1220.52ms count=1
+12-17 07:33:58.790   503   525 D OomAdjuster: Not killing cached processes
+12-17 07:33:59.197   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:33:59.659   797   797 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:33:59.798   503  2594 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:33:59.798   797  1911 D KeyguardService: setOccluded(false)
+12-17 07:33:59.798   797  1911 D KeyguardViewMediator: setOccluded(false)
+12-17 07:33:59.799   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:33:59.800   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:33:59.895   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:34:00.005  2485  2503 D EGL_emulation: app_time_stats: avg=1219.26ms min=1219.26ms max=1219.26ms count=1
+12-17 07:34:00.040   797   871 D EGL_emulation: app_time_stats: avg=1226.25ms min=39.36ms max=2413.15ms count=2
+12-17 07:34:01.022   503  2159 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:01.022   797   945 D KeyguardService: setOccluded(false)
+12-17 07:34:01.022   797   945 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:01.022   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:01.023   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:01.122   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:34:01.246  2485  2503 D EGL_emulation: app_time_stats: avg=1241.09ms min=1241.09ms max=1241.09ms count=1
+12-17 07:34:01.270   797   871 D EGL_emulation: app_time_stats: avg=1229.08ms min=1229.08ms max=1229.08ms count=1
+12-17 07:34:01.331  1009  1009 D BatteryUsageBroadcastReceiver: onReceive:android.intent.action.BATTERY_LEVEL_CHANGED
+12-17 07:34:01.331  1009  1009 D BatteryUsageBroadcastReceiver: fetch data because of event: ACTION_BATTERY_LEVEL_CHANGED
+12-17 07:34:01.332   503  2159 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 1000; state: ENABLED
+12-17 07:34:01.333  1009  1009 D BatteryUsageBroadcastReceiver: cancel sendBroadcastToFetchUsageData when broadcastDelay is 2339995ms.
+12-17 07:34:01.425   503   586 D ActivityManager: freezing 1892 com.android.traceur
+12-17 07:34:01.613   503   586 D ActivityManager: freezing 1827 com.android.imsserviceentitlement
+12-17 07:34:01.613   503   586 D ActivityManager: freezing 1179 com.android.cellbroadcastreceiver.module
+12-17 07:34:01.843   503   586 D ActivityManager: freezing 1651 com.android.providers.calendar
+12-17 07:34:02.245   503   868 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:02.245   797  1911 D KeyguardService: setOccluded(false)
+12-17 07:34:02.245   797  1911 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:02.245   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:02.248   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:02.351   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:34:02.482  2485  2503 D EGL_emulation: app_time_stats: avg=1235.41ms min=1235.41ms max=1235.41ms count=1
+12-17 07:34:02.497   797   871 D EGL_emulation: app_time_stats: avg=613.30ms min=39.85ms max=1186.75ms count=2
+12-17 07:34:03.153   503   586 D ActivityManager: freezing 2019 com.android.camera2
+12-17 07:34:03.369   503   586 D ActivityManager: freezing 1928 com.android.calendar
+12-17 07:34:03.456   503   586 D ActivityManager: freezing 2059 com.android.contacts
+12-17 07:34:03.476   503   868 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:03.476   797   819 D KeyguardService: setOccluded(false)
+12-17 07:34:03.476   797   819 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:03.477   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:03.477   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:03.574   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:34:03.701   503   586 D ActivityManager: freezing 2132 com.android.dynsystem:dynsystem
+12-17 07:34:03.702   503   586 D ActivityManager: freezing 2096 com.android.dynsystem
+12-17 07:34:03.702   503   586 D ActivityManager: freezing 1913 com.android.localtransport
+12-17 07:34:03.702   503   586 D ActivityManager: freezing 1685 com.android.keychain
+12-17 07:34:03.713  2485  2503 D EGL_emulation: app_time_stats: avg=1230.65ms min=1230.65ms max=1230.65ms count=1
+12-17 07:34:04.343   503   586 D ActivityManager: freezing 2169 com.android.messaging
+12-17 07:34:04.713   503  2159 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:04.714   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:04.716   797   945 D KeyguardService: setOccluded(false)
+12-17 07:34:04.717   797   945 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:04.717   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:04.726  2485  2485 D CompatibilityChangeReporter: Compat change id reported: 147798919; UID 10141; state: ENABLED
+12-17 07:34:04.738   503   868 D CoreBackPreview: Window{c36bbdd u0 Toast}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f2c1623, mPriority=0, mIsAnimationCallback=false}
+12-17 07:34:04.900   503   586 D ActivityManager: freezing 2242 com.android.rkpdapp
+12-17 07:34:05.067  2485  2503 D EGL_emulation: app_time_stats: avg=1353.73ms min=1353.73ms max=1353.73ms count=1
+12-17 07:34:05.068   503   525 D OomAdjuster: Not killing cached processes
+12-17 07:34:05.084   503   586 D ActivityManager: freezing 2286 com.android.statementservice
+12-17 07:34:05.202   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:06.741   503  2159 V NotificationService: created channel: NotificationChannel{mId='shell_cmd', mName=Shell command, mDescription=, mImportance=3, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=false, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=true, mOriginalImp=3, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+12-17 07:34:06.741   503  2159 V NotificationManager: posting: Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE)
+12-17 07:34:06.944   503   503 D FlashNotifController: requestStartFlashNotification
+12-17 07:34:06.944   503   503 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 07:34:06.944   503   503 D FlashNotifController: Flash notification is disabled
+12-17 07:34:06.948   503   503 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-17 07:34:06.955   449   449 D NuPlayerDriver: NuPlayerDriver(0x711126c2e950) created, clientPid(797)
+12-17 07:34:06.955   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 07:34:06.955   449   449 D MediaPlayerService: OMX service is not available
+12-17 07:34:06.963   797   871 D EGL_emulation: app_time_stats: avg=2232.97ms min=46.20ms max=4419.74ms count=2
+12-17 07:34:06.966   449  2646 D GenericSource: FileSource remote
+12-17 07:34:07.005   503   868 I MediaFocusControl: requestAudioFocus() from uid/pid 10117/797 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@e114174 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 07:34:07.005   503   868 I AudioService.FadeOutManager: unfadeOutUid() uid:10117
+12-17 07:34:07.074   797   797 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@53e14dd
+12-17 07:34:07.074   503   868 D CoreBackPreview: Window{c36bbdd u0 Toast}: Setting back callback null
+12-17 07:34:07.075   503   868 W InputManager-JNI: Input channel object 'c36bbdd Toast (client)' was disposed without first being removed with the input manager!
+12-17 07:34:07.077   503   868 W NotificationService: Toast already killed. pkg=com.spendring.app token=android.os.BinderProxy@2cb7a26
+12-17 07:34:07.287  2485  2503 D EGL_emulation: app_time_stats: avg=2220.17ms min=2220.17ms max=2220.17ms count=1
+12-17 07:34:07.506   449  2643 I GenericSource: start
+12-17 07:34:07.506   797   797 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 07:34:07.506   797   797 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 07:34:07.508   449  2650 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 07:34:07.509   449  2650 I CCodec  : setting up 'default' as default (vendor) store
+12-17 07:34:07.510   449  2650 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 07:34:07.510   449  2650 D CCodecConfig: read media type: audio/vorbis
+12-17 07:34:07.511   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 07:34:07.511   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 07:34:07.511   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 07:34:07.511   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 07:34:07.511   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 07:34:07.511   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 07:34:07.512   449  2650 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 07:34:07.512   449  2650 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 07:34:07.512   449  2650 D CCodecConfig: c2 config diff is Dict {
+12-17 07:34:07.512   449  2650 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 07:34:07.512   449  2650 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 07:34:07.512   449  2650 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 07:34:07.512   449  2650 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 07:34:07.512   449  2650 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 07:34:07.512   449  2650 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 07:34:07.512   449  2650 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 07:34:07.512   449  2650 D CCodecConfig: }
+12-17 07:34:07.513   449  2650 D MediaCodec: flushMediametrics
+12-17 07:34:07.513   449  2650 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 07:34:07.513   449  2650 D CCodecConfig: no c2 equivalents for durationUs
+12-17 07:34:07.513   449  2650 D CCodecConfig: no c2 equivalents for csd-1
+12-17 07:34:07.513   449  2650 D CCodecConfig: no c2 equivalents for flags
+12-17 07:34:07.513   449  2650 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 07:34:07.514   449  2650 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 07:34:07.514   449  2650 D CCodec  : encoding statistics level = 0
+12-17 07:34:07.514   449  2650 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t bitrate = 70000
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t channel-count = 1
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t max-input-size = 32768
+12-17 07:34:07.514   449  2650 D CCodec  :   string mime = "audio/vorbis"
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t sample-rate = 48000
+12-17 07:34:07.514   449  2650 D CCodec  : }
+12-17 07:34:07.514   449  2650 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t channel-count = 1
+12-17 07:34:07.514   449  2650 D CCodec  :   string mime = "audio/raw"
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t sample-rate = 48000
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t channel-mask = 1
+12-17 07:34:07.514   449  2650 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 07:34:07.514   449  2650 D CCodec  : }
+12-17 07:34:07.514   449  2650 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 07:34:07.514   449  2650 I MediaCodec: MediaCodec will operate in async mode
+12-17 07:34:07.514   449  2649 D MediaCodec: keep callback message for reclaim
+12-17 07:34:07.514   449  2650 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 07:34:07.514   449  2650 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 07:34:07.514   449  2650 D C2Store : Using DMABUF Heaps
+12-17 07:34:07.515   449  2650 D CCodecBufferChannel: [c2.android.vorbis.decoder#585] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-17 07:34:07.515   503   865 D BufferPoolAccessor2.0: bufferpool2 0x751703c422f8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/18 (fetch/transfer)
+12-17 07:34:07.515   503   865 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c422f8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 18, 67% unfetched
+12-17 07:34:07.515   503   865 D BufferPoolAccessor2.0: bufferpool2 0x751703c46f48 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+12-17 07:34:07.515   503   865 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c46f48 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+12-17 07:34:07.515   503   865 D BufferPoolAccessor2.0: bufferpool2 0x751703c46168 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/26 (fetch/transfer)
+12-17 07:34:07.515   503   865 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c46168 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 26, 77% unfetched
+12-17 07:34:07.515   503   601 D BufferPoolAccessor2.0: bufferpool2 0x751703c4d2b8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+12-17 07:34:07.515   503   601 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c4d2b8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+12-17 07:34:07.515   797  1176 D BufferPoolAccessor2.0: bufferpool2 0x751703c2ccb8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/36 (fetch/transfer)
+12-17 07:34:07.515   797  1176 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c2ccb8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 36, 83% unfetched
+12-17 07:34:07.515   503   601 D BufferPoolAccessor2.0: bufferpool2 0x751703c43578 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/34 (fetch/transfer)
+12-17 07:34:07.515   503   601 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c43578 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 34, 85% unfetched
+12-17 07:34:07.515   797  1176 D BufferPoolAccessor2.0: bufferpool2 0x751703c28e48 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/38 (fetch/transfer)
+12-17 07:34:07.515   797  1176 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c28e48 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 38, 87% unfetched
+12-17 07:34:07.515   503   601 D BufferPoolAccessor2.0: bufferpool2 0x751703c4c728 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/34 (fetch/transfer)
+12-17 07:34:07.515   503   601 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c4c728 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 34, 85% unfetched
+12-17 07:34:07.515   797  1176 D BufferPoolAccessor2.0: bufferpool2 0x751703c29098 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/18 (fetch/transfer)
+12-17 07:34:07.515   797  1176 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x751703c29098 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 18, 72% unfetched
+12-17 07:34:07.516   449  2650 I CCodecBufferChannel: [c2.android.vorbis.decoder#585] Created output block pool with allocatorID 16 => poolID 26 - OK
+12-17 07:34:07.516   449  2650 D CCodecBufferChannel: [c2.android.vorbis.decoder#585] Configured output block pool ids 26 => OK
+12-17 07:34:07.516   449  2650 I DMABUFHEAPS: Using DMA-BUF heap named: system
+12-17 07:34:07.517   457  2654 D SimpleC2Component: Using output block pool with poolID 26 => got 26 - 0
+12-17 07:34:07.521   384   737 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 07:34:07.521   384   737 D AF::TrackHandle: OpPlayAudio: track:55 usage:5 not muted
+12-17 07:34:07.523   384   737 D audioserver: FGS Logger Transaction failed
+12-17 07:34:07.523   384   737 D audioserver: -129
+12-17 07:34:07.529   449  2648 D AudioTrack: getTimestamp_l(15): device stall time corrected using current time 66201647729
+12-17 07:34:07.598   384   482 D AudioFlinger: mixer(0x7fe37d1a2930) throttle end: throttle time(33)
+12-17 07:34:08.037   503   868 D WifiNl80211Manager: Scan result ready event
+12-17 07:34:08.037   503   868 D WifiNative: Scan result ready event
+12-17 07:34:08.600   449  2650 D CCodecBufferChannel: [c2.android.vorbis.decoder#585] buffers after EOS ignored (0 us)
+12-17 07:34:08.600   449  2650 D CCodecBufferChannel: [c2.android.vorbis.decoder#585] buffers after EOS ignored (0 us)
+12-17 07:34:08.801   503   586 D ActivityManager: freezing 1729 android.process.media
+12-17 07:34:08.861   449  2648 D AudioTrack: stop(15): called with 82980 frames delivered
+12-17 07:34:09.282   503   516 I MediaFocusControl: abandonAudioFocus() from uid/pid 10117/797 clientId=android.media.AudioManager@e114174
+12-17 07:34:09.283   797  2641 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 07:34:09.283   797  2641 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 07:34:09.283   449  2191 D NuPlayerDriver: reset(0x711126c2e950) at state 6
+12-17 07:34:09.284   457   457 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:34:09.284   457   457 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:34:09.285   449  2650 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:34:09.285   449  2650 D MediaCodec: flushMediametrics
+12-17 07:34:09.287   449  2643 D NuPlayerDriver: notifyResetComplete(0x711126c2e950)
+12-17 07:34:09.287   449  2191 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 07:34:09.344   384   482 D audioserver: FGS Logger Transaction failed
+12-17 07:34:09.344   384   482 D audioserver: -129
+12-17 07:34:09.356   384   482 D audioserver: FGS Logger Transaction failed
+12-17 07:34:09.357   384   482 D audioserver: -129
+12-17 07:34:09.659   797   797 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:34:09.776   503   516 V NotificationService: created channel: NotificationChannel{mId='shell_cmd', mName=Shell command, mDescription=, mImportance=3, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=false, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=true, mOriginalImp=3, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+12-17 07:34:09.776   503   516 V NotificationManager: posting: Notification(channel=shell_cmd shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE)
+12-17 07:34:09.978   503   503 D FlashNotifController: requestStartFlashNotification
+12-17 07:34:09.979   503   503 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 07:34:09.979   503   503 D FlashNotifController: Flash notification is disabled
+12-17 07:34:09.979   503   503 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-17 07:34:09.993   797   871 D EGL_emulation: app_time_stats: avg=606.17ms min=32.84ms max=2698.27ms count=5
+12-17 07:34:09.996   449  2191 D NuPlayerDriver: NuPlayerDriver(0x711126c29390) created, clientPid(797)
+12-17 07:34:09.997   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 07:34:09.997   449  2191 D MediaPlayerService: OMX service is not available
+12-17 07:34:09.999   449  2672 D GenericSource: FileSource remote
+12-17 07:34:10.001   503  2594 I MediaFocusControl: requestAudioFocus() from uid/pid 10117/797 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@d9bee63 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 07:34:10.002   503  2594 I AudioService.FadeOutManager: unfadeOutUid() uid:10117
+12-17 07:34:10.008   503   586 D ActivityManager: freezing 1393 android.process.acore
+12-17 07:34:10.067   503   586 D ActivityManager: freezing 799 com.android.permissioncontroller
+12-17 07:34:10.286  2485  2503 D EGL_emulation: app_time_stats: avg=2998.65ms min=2998.65ms max=2998.65ms count=1
+12-17 07:34:10.503   449  2671 I GenericSource: start
+12-17 07:34:10.504   797   797 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 07:34:10.504   797   797 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 07:34:10.509   449  2676 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 07:34:10.509   449  2676 I CCodec  : setting up 'default' as default (vendor) store
+12-17 07:34:10.510   449  2676 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 07:34:10.510   449  2676 D CCodecConfig: read media type: audio/vorbis
+12-17 07:34:10.511   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 07:34:10.511   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 07:34:10.511   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 07:34:10.511   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 07:34:10.511   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 07:34:10.512   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 07:34:10.512   449  2676 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 07:34:10.512   449  2676 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 07:34:10.512   449  2676 D CCodecConfig: c2 config diff is Dict {
+12-17 07:34:10.512   449  2676 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 07:34:10.512   449  2676 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 07:34:10.512   449  2676 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 07:34:10.512   449  2676 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 07:34:10.512   449  2676 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 07:34:10.512   449  2676 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 07:34:10.512   449  2676 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 07:34:10.512   449  2676 D CCodecConfig: }
+12-17 07:34:10.513   449  2676 D MediaCodec: flushMediametrics
+12-17 07:34:10.513   449  2676 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 07:34:10.513   449  2676 D CCodecConfig: no c2 equivalents for durationUs
+12-17 07:34:10.513   449  2676 D CCodecConfig: no c2 equivalents for csd-1
+12-17 07:34:10.513   449  2676 D CCodecConfig: no c2 equivalents for flags
+12-17 07:34:10.513   449  2676 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 07:34:10.513   449  2676 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 07:34:10.513   449  2676 D CCodec  : encoding statistics level = 0
+12-17 07:34:10.513   449  2676 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t bitrate = 70000
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t channel-count = 1
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t max-input-size = 32768
+12-17 07:34:10.513   449  2676 D CCodec  :   string mime = "audio/vorbis"
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t sample-rate = 48000
+12-17 07:34:10.513   449  2676 D CCodec  : }
+12-17 07:34:10.513   449  2676 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t channel-count = 1
+12-17 07:34:10.513   449  2676 D CCodec  :   string mime = "audio/raw"
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t sample-rate = 48000
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t channel-mask = 1
+12-17 07:34:10.513   449  2676 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 07:34:10.513   449  2676 D CCodec  : }
+12-17 07:34:10.514   449  2676 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 07:34:10.514   449  2676 I MediaCodec: MediaCodec will operate in async mode
+12-17 07:34:10.514   449  2675 D MediaCodec: keep callback message for reclaim
+12-17 07:34:10.514   449  2676 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 07:34:10.514   449  2676 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 07:34:10.515   449  2676 D CCodecBufferChannel: [c2.android.vorbis.decoder#526] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-17 07:34:10.515   449  2676 I CCodecBufferChannel: [c2.android.vorbis.decoder#526] Created output block pool with allocatorID 16 => poolID 27 - OK
+12-17 07:34:10.515   449  2676 D CCodecBufferChannel: [c2.android.vorbis.decoder#526] Configured output block pool ids 27 => OK
+12-17 07:34:10.516   457  2677 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
+12-17 07:34:10.519   384   749 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 07:34:10.519   384   749 D AF::TrackHandle: OpPlayAudio: track:56 usage:5 not muted
+12-17 07:34:10.521   384   749 D audioserver: FGS Logger Transaction failed
+12-17 07:34:10.521   384   749 D audioserver: -129
+12-17 07:34:10.523   449  2674 D AudioTrack: getTimestamp_l(16): device stall time corrected using current time 69195326600
+12-17 07:34:11.338   503   586 D ActivityManager: freezing 1009 com.android.settings
+12-17 07:34:11.536   503   715 E WifiHealthMonitor:  Hit PackageManager exception
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: android.content.pm.PackageManager$NameNotFoundException: No module info for package: com.android.wifi
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getModuleInfo(ApplicationPackageManager.java:1190)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.getWifiStackVersion(WifiHealthMonitor.java:367)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.extractCurrentSoftwareBuildInfo(WifiHealthMonitor.java:588)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootSwBuildCheck(WifiHealthMonitor.java:523)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootDetectionHandler(WifiHealthMonitor.java:514)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.-$$Nest$mpostBootDetectionHandler(WifiHealthMonitor.java:0)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor$2.onAlarm(WifiHealthMonitor.java:190)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:375)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at com.android.server.wifi.RunnerHandler.dispatchMessage(RunnerHandler.java:122)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.os.Looper.loop(Looper.java:294)
+12-17 07:34:11.536   503   715 E WifiHealthMonitor: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-17 07:34:11.739     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-17 07:34:11.824   797   819 D KeyguardService: setOccluded(false)
+12-17 07:34:11.824   797   819 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:11.824   503  2594 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:11.826   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:11.826   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:11.853   449  2676 D CCodecBufferChannel: [c2.android.vorbis.decoder#526] buffers after EOS ignored (0 us)
+12-17 07:34:11.854   449  2676 D CCodecBufferChannel: [c2.android.vorbis.decoder#526] buffers after EOS ignored (0 us)
+12-17 07:34:11.854   449  2676 D CCodecBufferChannel: [c2.android.vorbis.decoder#526] buffers after EOS ignored (0 us)
+12-17 07:34:11.854   449  2674 D AudioTrack: stop(16): called with 82980 frames delivered
+12-17 07:34:12.319   503  2594 I MediaFocusControl: abandonAudioFocus() from uid/pid 10117/797 clientId=android.media.AudioManager@d9bee63
+12-17 07:34:12.320   797  2669 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 07:34:12.320   797  2669 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 07:34:12.320   449   449 D NuPlayerDriver: reset(0x711126c29390) at state 6
+12-17 07:34:12.322   449  2676 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:34:12.322   457   463 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:34:12.322   457   463 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:34:12.323   449  2675 D MediaCodec: flushMediametrics
+12-17 07:34:12.323   449  2671 D NuPlayerDriver: notifyResetComplete(0x711126c29390)
+12-17 07:34:12.325   449  2675 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 07:34:12.381   384   482 D audioserver: FGS Logger Transaction failed
+12-17 07:34:12.381   384   482 D audioserver: -129
+12-17 07:34:12.393   384   482 D audioserver: FGS Logger Transaction failed
+12-17 07:34:12.393   384   482 D audioserver: -129
+12-17 07:34:12.516   503   839 D BufferPoolAccessor2.0: evictor expired: 6, evicted: 0
+12-17 07:34:12.516   797  1175 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 0
+12-17 07:34:12.987  2485  2503 D EGL_emulation: app_time_stats: avg=2700.75ms min=2700.75ms max=2700.75ms count=1
+12-17 07:34:13.010  2485  2500 I OpenGLRenderer: Davey! duration=1166ms; Flags=0, FrameTimelineVsyncId=4941, IntendedVsync=70508903024, Vsync=70858903010, InputEventId=0, HandleInputStart=70862104662, AnimationStart=70862107327, PerformTraversalsStart=70862127094, DrawStart=70868386755, FrameDeadline=70525569690, FrameInterval=70861947949, FrameStartTime=16666666, SyncQueued=70896701594, SyncStart=70896757312, IssueDrawCommandsStart=70897100513, SwapBuffers=71589486579, FrameCompleted=71675735635, DequeueBufferDuration=3216, QueueBufferDuration=289240, GpuCompleted=71675735635, SwapBuffersCompleted=71659242021, DisplayPresentTime=0, CommandSubmissionCompleted=71589486579, 
+12-17 07:34:13.041   503   525 D OomAdjuster: Not killing cached processes
+12-17 07:34:13.902  2690  2690 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:13.902  2690  2690 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:13.916   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:14.110     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:13.916  2690  2691 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:14.020  2485  2503 D EGL_emulation: app_time_stats: avg=98.46ms min=30.65ms max=359.37ms count=10
+12-17 07:34:14.213   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:14.520   449  2653 D BufferPoolAccessor2.0: bufferpool2 0x7110e6c283d8 : 0(0 size) total buffers - 0(0 size) used buffers - 95/103 (recycle/alloc) - 8/198 (fetch/transfer)
+12-17 07:34:14.520   449  2653 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-17 07:34:14.520   457   794 D BufferPoolAccessor2.0: bufferpool2 0x79d373e92bf8 : 0(0 size) total buffers - 0(0 size) used buffers - 94/97 (recycle/alloc) - 3/96 (fetch/transfer)
+12-17 07:34:14.521   457   794 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-17 07:34:15.049  2485  2503 D EGL_emulation: app_time_stats: avg=60.24ms min=24.17ms max=199.79ms count=16
+12-17 07:34:15.246   330  2657 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 373184
+12-17 07:34:15.812  2699  2699 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:15.813  2699  2699 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:15.897   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:15.897  2699  2700 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:16.087     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:16.079  2485  2503 D EGL_emulation: app_time_stats: avg=49.24ms min=25.13ms max=199.43ms count=19
+12-17 07:34:16.827   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:34:17.100  2485  2503 D EGL_emulation: app_time_stats: avg=70.69ms min=23.37ms max=199.74ms count=14
+12-17 07:34:17.242   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:17.521   449  2653 D BufferPoolAccessor2.0: bufferpool2 0x7110e6c26a68 : 0(0 size) total buffers - 0(0 size) used buffers - 96/104 (recycle/alloc) - 8/198 (fetch/transfer)
+12-17 07:34:17.521   449  2653 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-17 07:34:17.521   457   794 D BufferPoolAccessor2.0: bufferpool2 0x79d373e940c8 : 0(0 size) total buffers - 0(0 size) used buffers - 94/97 (recycle/alloc) - 3/96 (fetch/transfer)
+12-17 07:34:17.521   457   794 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-17 07:34:17.771  2708  2708 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:17.771  2708  2708 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:17.781   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:17.782  2708  2709 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:17.978     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:18.005   503  2594 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:18.006   797  1911 D KeyguardService: setOccluded(false)
+12-17 07:34:18.006   797  1911 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:18.007   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:18.007   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:18.429  2485  2503 D EGL_emulation: app_time_stats: avg=99.32ms min=22.78ms max=547.21ms count=13
+12-17 07:34:18.434   503   525 D OomAdjuster: Not killing cached processes
+12-17 07:34:19.634  2485  2503 D EGL_emulation: app_time_stats: avg=1204.94ms min=1204.94ms max=1204.94ms count=1
+12-17 07:34:19.702   797   797 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:34:19.748   797   871 D EGL_emulation: app_time_stats: avg=1081.62ms min=2.42ms max=9272.06ms count=9
+12-17 07:34:20.087  2717  2717 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:20.088  2717  2717 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:20.099   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:20.100  2717  2718 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:20.296     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:20.247   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:20.637  2485  2503 D EGL_emulation: app_time_stats: avg=54.54ms min=23.23ms max=377.72ms count=17
+12-17 07:34:21.822  2726  2726 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:21.822  2726  2726 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:21.832   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:21.832  2726  2727 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:22.028     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:22.084  2485  2503 D EGL_emulation: app_time_stats: avg=93.16ms min=25.66ms max=583.91ms count=15
+12-17 07:34:23.086  2485  2503 D EGL_emulation: app_time_stats: avg=51.06ms min=21.17ms max=348.27ms count=19
+12-17 07:34:23.251   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:23.433   503   778 D ActivityManager: sync unfroze 799 com.android.permissioncontroller for 6
+12-17 07:34:23.435   799  2374 I PermissionControllerServiceImpl: Updating user sensitive for user 0
+12-17 07:34:23.476   503   513 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-17 07:34:23.476   503   513 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-17 07:34:23.478   503   524 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-17 07:34:23.479   503   524 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-17 07:34:23.581  2735  2735 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:23.582  2735  2735 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:23.594   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:23.594  2735  2736 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:23.789     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:24.102  2485  2503 D EGL_emulation: app_time_stats: avg=97.61ms min=22.27ms max=639.97ms count=10
+12-17 07:34:25.250  2485  2503 D EGL_emulation: app_time_stats: avg=48.38ms min=24.86ms max=306.60ms count=22
+12-17 07:34:25.376  2744  2744 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:25.376  2744  2744 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:25.397   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:25.397  2744  2745 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:25.594     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:26.275  2485  2503 D EGL_emulation: app_time_stats: avg=48.06ms min=22.84ms max=238.86ms count=20
+12-17 07:34:27.315  2753  2753 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:27.315  2753  2753 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:27.518     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:27.322   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:27.322  2753  2754 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:27.578  2755  2755 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-17 07:34:27.581  2755  2755 I AndroidRuntime: Using default boot image
+12-17 07:34:27.581  2755  2755 I AndroidRuntime: Leaving lock profiling enabled
+12-17 07:34:27.583  2755  2755 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 07:34:27.583  2755  2755 I app_process: Using CollectorTypeCC GC.
+12-17 07:34:27.633  2755  2755 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 07:34:27.640  2755  2755 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 07:34:27.640  2755  2755 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 07:34:27.645  2755  2755 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 07:34:27.645  2755  2755 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 07:34:27.647  2755  2755 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+12-17 07:34:27.649  2755  2755 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+12-17 07:34:27.662  2755  2755 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 07:34:27.664  2755  2755 D UiAutomationConnection: Created on user UserHandle{0}
+12-17 07:34:27.664  2755  2755 I UiAutomation: Initialized for user 0 on display 0
+12-17 07:34:27.664  2755  2755 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-17 07:34:27.665   503   868 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-17 07:34:27.665   503   868 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+12-17 07:34:27.667   503   868 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 07:34:27.668  2755  2769 V UiAutomation: Init UiAutomation@57c94d2[id=1, displayId=0, flags=0]
+12-17 07:34:27.677   503   503 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-17 07:34:27.678   503   868 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 07:34:27.691   503   957 D SafetySourceDataValidator: No cert check requested for package com.android.permissioncontroller
+12-17 07:34:28.693  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@11d2f; boundsInParent: Rect(0, 0 - 986, 99); boundsInScreen: Rect(47, 128 - 1033, -4276); boundsInWindow: Rect(47, 128 - 1033, -4276); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.694  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12872; boundsInParent: Rect(0, 0 - 986, 65); boundsInScreen: Rect(47, 128 - 1033, -4211); boundsInWindow: Rect(47, 128 - 1033, -4211); packageName: com.spendring.app; className: android.widget.TextView; text: Thu 10 Dec → Thu 24 Dec  ·  $18 a day left; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.695  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12c33; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 128 - 1033, -4099); boundsInWindow: Rect(47, 128 - 1033, -4099); packageName: com.spendring.app; className: android.widget.TextView; text: SPENDING MONEY; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.698  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12ff4; boundsInParent: Rect(0, 0 - 986, 1061); boundsInScreen: Rect(47, 128 - 1033, -3017); boundsInWindow: Rect(47, 128 - 1033, -3017); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.701  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@15d00; boundsInParent: Rect(0, 0 - 986, 129); boundsInScreen: Rect(47, 128 - 1033, -2846); boundsInWindow: Rect(47, 128 - 1033, -2846); packageName: com.spendring.app; className: android.widget.TextView; text: +  Add a purchase; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.702  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@160c1; boundsInParent: Rect(0, 0 - 986, 129); boundsInScreen: Rect(47, 128 - 1033, -2691); boundsInWindow: Rect(47, 128 - 1033, -2691); packageName: com.spendring.app; className: android.widget.TextView; text: Import purchases from a code; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.703  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@16482; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 128 - 1033, -2579); boundsInWindow: Rect(47, 128 - 1033, -2579); packageName: com.spendring.app; className: android.widget.TextView; text: FUEL; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.704  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@16843; boundsInParent: Rect(0, 0 - 986, 282); boundsInScreen: Rect(47, 128 - 1033, -2276); boundsInWindow: Rect(47, 128 - 1033, -2276); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.705  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1864b; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 128 - 1033, -2164); boundsInWindow: Rect(47, 128 - 1033, -2164); packageName: com.spendring.app; className: android.widget.TextView; text: YOUR PLAN; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.707  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@18a0c; boundsInParent: Rect(0, 0 - 986, 1680); boundsInScreen: Rect(47, 128 - 1033, -463); boundsInWindow: Rect(47, 128 - 1033, -463); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.708  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1a092; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 128 - 1033, -351); boundsInWindow: Rect(47, 128 - 1033, -351); packageName: com.spendring.app; className: android.widget.TextView; text: WHERE IT WENT; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.709  2755  2755 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1a453; boundsInParent: Rect(0, 0 - 986, 389); boundsInScreen: Rect(47, 128 - 1033, 59); boundsInWindow: Rect(47, 128 - 1033, 59); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:28.782  2755  2755 W AccessibilityNodeInfoDumper: Fetch time: 93ms
+12-17 07:34:28.788   503   868 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 07:34:28.788   503   868 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-17 07:34:28.789  2755  2755 D AndroidRuntime: Shutting down VM
+12-17 07:34:28.790   503   503 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 07:34:29.636   503   957 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+12-17 07:34:29.669   384   737 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+12-17 07:34:29.673   384   737 D AF::TrackHandle: OpPlayAudio: track:57 usage:13 not muted
+12-17 07:34:29.681   384   749 D audioserver: FGS Logger Transaction failed
+12-17 07:34:29.681   384   749 D audioserver: -129
+12-17 07:34:29.683   797   797 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:34:29.728   384   482 D AudioFlinger: mixer(0x7fe37d1a2930) throttle end: throttle time(33)
+12-17 07:34:29.841   384   482 D audioserver: FGS Logger Transaction failed
+12-17 07:34:29.841   384   482 D audioserver: -129
+12-17 07:34:29.970  2485  2503 D EGL_emulation: app_time_stats: avg=302.52ms min=18.07ms max=2972.88ms count=12
+12-17 07:34:29.972   503   957 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10141; state: DISABLED
+12-17 07:34:29.972   503   957 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10141; state: DISABLED
+12-17 07:34:29.991   503   957 D CoreBackPreview: Window{690a774 u0 com.spendring.app/com.spendring.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@16a685e, mPriority=0, mIsAnimationCallback=false}
+12-17 07:34:30.079  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741835
+12-17 07:34:30.079  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741836
+12-17 07:34:30.080  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741837
+12-17 07:34:30.080  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741838
+12-17 07:34:30.081  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741839
+12-17 07:34:30.486   503   516 I ImeTracker: com.spendring.app:c56c4a3c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 07:34:30.486   503   516 I ImeTracker: com.spendring.app:c56c4a3c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 07:34:31.213  2786  2786 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:31.213  2786  2786 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:31.423     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:31.228   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:31.228  2786  2787 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:31.437   503   523 D AutofillManagerService: onBackKeyPressed()
+12-17 07:34:31.438  2485  2485 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f7986a3
+12-17 07:34:31.438   503   957 D CoreBackPreview: Window{690a774 u0 com.spendring.app/com.spendring.app.MainActivity}: Setting back callback null
+12-17 07:34:31.443   503   957 W InputManager-JNI: Input channel object '690a774 com.spendring.app/com.spendring.app.MainActivity (client)' was disposed without first being removed with the input manager!
+12-17 07:34:31.448  2485  2485 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-17 07:34:31.461   503   525 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+12-17 07:34:31.477   503   516 I ImeTracker: com.spendring.app:7d016c4d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 07:34:31.477   503   516 I ImeTracker: com.spendring.app:7d016c4d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 07:34:31.523  2485  2503 D EGL_emulation: app_time_stats: avg=307.28ms min=45.99ms max=914.89ms count=5
+12-17 07:34:32.533  2485  2503 D EGL_emulation: app_time_stats: avg=501.30ms min=30.72ms max=971.88ms count=2
+12-17 07:34:32.739   330  2657 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 521152
+12-17 07:34:33.469   503   778 D OomAdjuster: Not killing cached processes
+12-17 07:34:33.717  2485  2503 D EGL_emulation: app_time_stats: avg=50.89ms min=20.31ms max=353.01ms count=22
+12-17 07:34:34.367  2808  2808 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-17 07:34:34.370  2808  2808 I AndroidRuntime: Using default boot image
+12-17 07:34:34.370  2808  2808 I AndroidRuntime: Leaving lock profiling enabled
+12-17 07:34:34.372  2808  2808 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 07:34:34.372  2808  2808 I app_process: Using CollectorTypeCC GC.
+12-17 07:34:34.418  2808  2808 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 07:34:34.426  2808  2808 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 07:34:34.426  2808  2808 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 07:34:34.430  2808  2808 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 07:34:34.430  2808  2808 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 07:34:34.431  2808  2808 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+12-17 07:34:34.431  2808  2808 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+12-17 07:34:34.442  2808  2808 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 07:34:34.444  2808  2808 D UiAutomationConnection: Created on user UserHandle{0}
+12-17 07:34:34.444  2808  2808 I UiAutomation: Initialized for user 0 on display 0
+12-17 07:34:34.444  2808  2808 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-17 07:34:34.445   503  2594 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-17 07:34:34.445   503  2594 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+12-17 07:34:34.446   503  2594 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 07:34:34.447  2808  2822 V UiAutomation: Init UiAutomation@7eecdb1[id=2, displayId=0, flags=0]
+12-17 07:34:34.450   503   503 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-17 07:34:34.452   503  2594 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 07:34:34.473   503  2594 D SafetySourceDataValidator: No cert check requested for package com.android.permissioncontroller
+12-17 07:34:35.267   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:35.455  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@11d39; boundsInParent: Rect(0, 0 - 986, 99); boundsInScreen: Rect(47, 128 - 1033, -727); boundsInWindow: Rect(47, 128 - 1033, -727); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.456  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1287c; boundsInParent: Rect(0, 0 - 986, 65); boundsInScreen: Rect(47, 128 - 1033, -662); boundsInWindow: Rect(47, 128 - 1033, -662); packageName: com.spendring.app; className: android.widget.TextView; text: Thu 10 Dec → Thu 24 Dec  ·  $18 a day left; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.457  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12c3d; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 128 - 1033, -550); boundsInWindow: Rect(47, 128 - 1033, -550); packageName: com.spendring.app; className: android.widget.TextView; text: SPENDING MONEY; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.459  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@133bf; boundsInParent: Rect(0, 0 - 902, 94); boundsInScreen: Rect(89, 128 - 991, -393); boundsInWindow: Rect(89, 128 - 991, -393); packageName: com.spendring.app; className: android.widget.TextView; text: For the card each cycle (AUD). Fuel has its own allowance below.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.459  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13780; boundsInParent: Rect(0, 0 - 902, 119); boundsInScreen: Rect(89, 128 - 991, -259); boundsInWindow: Rect(89, 128 - 991, -259); packageName: com.spendring.app; className: android.widget.EditText; text: 300; error: null; maxTextLength: 5000; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: true
+12-17 07:34:35.460  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b41; boundsInParent: Rect(0, 0 - 902, 89); boundsInScreen: Rect(89, 128 - 991, -170); boundsInWindow: Rect(89, 128 - 991, -170); packageName: com.spendring.app; className: android.widget.TextView; text: Money comes in every; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.461  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f02; boundsInParent: Rect(0, 0 - 902, 109); boundsInScreen: Rect(89, 128 - 991, -46); boundsInWindow: Rect(89, 128 - 991, -46); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.461  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@14e06; boundsInParent: Rect(0, 0 - 902, 89); boundsInScreen: Rect(89, 128 - 991, 43); boundsInWindow: Rect(89, 128 - 991, 43); packageName: com.spendring.app; className: android.widget.TextView; text: Next refill (payday); error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.486  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d0fae; boundsInParent: Rect(0, 0 - 902, 39); boundsInScreen: Rect(89, 2172 - 991, 2105); boundsInWindow: Rect(89, 2172 - 991, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: SAVINGS; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.487  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d136f; boundsInParent: Rect(0, 0 - 902, 49); boundsInScreen: Rect(89, 2226 - 991, 2105); boundsInWindow: Rect(89, 2226 - 991, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.488  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d1eb2; boundsInParent: Rect(0, 0 - 902, 49); boundsInScreen: Rect(89, 2296 - 991, 2105); boundsInWindow: Rect(89, 2296 - 991, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.489  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d29f5; boundsInParent: Rect(0, 0 - 902, 49); boundsInScreen: Rect(89, 2366 - 991, 2105); boundsInWindow: Rect(89, 2366 - 991, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.490  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d3538; boundsInParent: Rect(0, 0 - 902, 49); boundsInScreen: Rect(89, 2436 - 991, 2105); boundsInWindow: Rect(89, 2436 - 991, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.491  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d407b; boundsInParent: Rect(0, 0 - 902, 86); boundsInScreen: Rect(89, 2500 - 991, 2105); boundsInWindow: Rect(89, 2500 - 991, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: From $5,000 on Tue 20 Oct, plus $400 each payday, extra hours and expected windfalls.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.491  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d443c; boundsInParent: Rect(0, 0 - 902, 39); boundsInScreen: Rect(89, 2633 - 991, 2105); boundsInWindow: Rect(89, 2633 - 991, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: CARD CASHBACK; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.492  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d47fd; boundsInParent: Rect(0, 0 - 902, 49); boundsInScreen: Rect(89, 2687 - 991, 2105); boundsInWindow: Rect(89, 2687 - 991, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.493  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d5340; boundsInParent: Rect(0, 0 - 902, 15); boundsInScreen: Rect(89, 2757 - 991, 2105); boundsInWindow: Rect(89, 2757 - 991, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.494  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d5ac2; boundsInParent: Rect(0, 0 - 902, 86); boundsInScreen: Rect(89, 2787 - 991, 2105); boundsInWindow: Rect(89, 2787 - 991, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: $168 more on the card this month for $20 cashback. Purchases Wallet sees count here.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.495  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d5e83; boundsInParent: Rect(0, 0 - 902, 129); boundsInScreen: Rect(89, 2915 - 991, 2105); boundsInWindow: Rect(89, 2915 - 991, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: Update my plan; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.495  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1a09c; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 3086 - 1033, 2105); boundsInWindow: Rect(47, 3086 - 1033, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: WHERE IT WENT; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.496  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1a45d; boundsInParent: Rect(0, 0 - 986, 389); boundsInScreen: Rect(47, 3219 - 1033, 2105); boundsInWindow: Rect(47, 3219 - 1033, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.497  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1abdf; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 3608 - 1033, 2105); boundsInWindow: Rect(47, 3608 - 1033, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: PURCHASES THIS CYCLE; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.498  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1afa0; boundsInParent: Rect(0, 0 - 986, 54); boundsInScreen: Rect(47, 3720 - 1033, 2105); boundsInWindow: Rect(47, 3720 - 1033, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: Tap one to change it or delete it.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.499  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1b361; boundsInParent: Rect(0, 0 - 986, 1520); boundsInScreen: Rect(47, 3795 - 1033, 2105); boundsInWindow: Rect(47, 3795 - 1033, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.500  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bae3; boundsInParent: Rect(0, 0 - 986, 112); boundsInScreen: Rect(47, 5315 - 1033, 2105); boundsInWindow: Rect(47, 5315 - 1033, 2105); packageName: com.spendring.app; className: android.widget.TextView; text: PAST CYCLES; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.500  2808  2808 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bea4; boundsInParent: Rect(0, 0 - 986, 133); boundsInScreen: Rect(47, 5448 - 1033, 2105); boundsInWindow: Rect(47, 5448 - 1033, 2105); packageName: com.spendring.app; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-17 07:34:35.503  2808  2808 W AccessibilityNodeInfoDumper: Fetch time: 51ms
+12-17 07:34:35.504   503  1580 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 07:34:35.504   503  1580 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-17 07:34:35.505   503   503 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 07:34:35.505  2808  2808 D AndroidRuntime: Shutting down VM
+12-17 07:34:37.897  2827  2827 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:37.897  2827  2827 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:38.103     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:37.908   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:37.908  2827  2828 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:38.114   503   523 D AutofillManagerService: onBackKeyPressed()
+12-17 07:34:38.270   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:38.341  2485  2503 D EGL_emulation: app_time_stats: avg=459.95ms min=21.27ms max=4263.94ms count=10
+12-17 07:34:39.311   503   957 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.spendring.app/.MainActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-17 07:34:39.311   797   819 D KeyguardService: setOccluded(false)
+12-17 07:34:39.311   797   819 D KeyguardViewMediator: setOccluded(false)
+12-17 07:34:39.311   797   797 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 07:34:39.313  2485  2485 D AutofillManager: view not autofillable - has multiline input type
+12-17 07:34:39.316   797   832 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.spendring.app/com.spendring.app.MainActivity}
+12-17 07:34:39.660   797   797 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:34:39.663  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741827
+12-17 07:34:39.663  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741828
+12-17 07:34:39.664  2485  2485 D AutofillManager: notifyViewEnteredForFillDialog:1073741829
+12-17 07:34:39.693  2485  2503 D EGL_emulation: app_time_stats: avg=225.26ms min=44.14ms max=533.02ms count=6
+12-17 07:34:39.695   503   525 D OomAdjuster: Not killing cached processes
+12-17 07:34:40.935  2485  2503 D EGL_emulation: app_time_stats: avg=616.04ms min=22.31ms max=1209.77ms count=2
+12-17 07:34:41.277   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:41.414  2841  2841 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:41.415  2841  2841 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:41.427   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:41.428  2841  2842 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:41.623     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:41.995  2485  2503 D EGL_emulation: app_time_stats: avg=59.03ms min=24.77ms max=363.50ms count=17
+12-17 07:34:43.117  2850  2850 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:43.117  2850  2850 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:43.131   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:43.131  2850  2851 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:43.327     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:43.386  2485  2503 D EGL_emulation: app_time_stats: avg=94.42ms min=18.89ms max=578.13ms count=14
+12-17 07:34:43.533   503   586 D ActivityManager: freezing 799 com.android.permissioncontroller
+12-17 07:34:44.309   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:44.313   503   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-17 07:34:44.423  2485  2503 D EGL_emulation: app_time_stats: avg=51.06ms min=18.51ms max=325.11ms count=19
+12-17 07:34:44.829  2859  2859 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:44.829  2859  2859 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:44.843   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:44.843  2859  2860 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:45.038     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:45.435  2485  2503 D EGL_emulation: app_time_stats: avg=73.94ms min=20.01ms max=546.20ms count=13
+12-17 07:34:46.574  2868  2868 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:46.574  2868  2868 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:46.588   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:46.784     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:46.588  2868  2869 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:46.797   797   797 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 07:34:46.797   797   797 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 07:34:46.797   797   797 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 07:34:46.846   797   797 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 07:34:46.850   797  2878 W RingtonePlayer: STOP command without a player
+12-17 07:34:47.083   324  1771 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-17 07:34:47.083   324  1771 W resolv  : TLS Handshake failed
+12-17 07:34:47.083   324  1771 W resolv  : query failed
+12-17 07:34:47.083   324  1771 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.3
+12-17 07:34:47.083   324  1771 W resolv  : Validation failed
+12-17 07:34:47.247   797   871 D EGL_emulation: app_time_stats: avg=13749.24ms min=263.10ms max=27235.37ms count=2
+12-17 07:34:47.249   797   871 D EGL_emulation: app_time_stats: avg=36391.06ms min=692.03ms max=72090.10ms count=2
+12-17 07:34:47.317   503  1580 D SystemServerTiming: getUserSwitchability-0
+12-17 07:34:47.317   503  1580 D SystemServerTiming: TM.isInCall
+12-17 07:34:47.317   503   957 D SystemServerTiming: getUserSwitchability-0
+12-17 07:34:47.317   503   957 D SystemServerTiming: TM.isInCall
+12-17 07:34:47.317   503  1580 V SystemServerTiming: TM.isInCall took to complete: 0ms
+12-17 07:34:47.317   503  1580 D SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH
+12-17 07:34:47.317   503   957 V SystemServerTiming: TM.isInCall took to complete: 0ms
+12-17 07:34:47.317   503   957 D SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH
+12-17 07:34:47.317   503   957 V SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH took to complete: 0ms
+12-17 07:34:47.317   503   957 D SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED
+12-17 07:34:47.317   503   957 V SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED took to complete: 0ms
+12-17 07:34:47.317   503   957 D SystemServerTiming: isUserUnlocked-USER_SYSTEM
+12-17 07:34:47.317   503   957 V SystemServerTiming: isUserUnlocked-USER_SYSTEM took to complete: 0ms
+12-17 07:34:47.317   503   957 V SystemServerTiming: getUserSwitchability-0 took to complete: 0ms
+12-17 07:34:47.318   503  1580 V SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH took to complete: 0ms
+12-17 07:34:47.318   503  1580 D SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED
+12-17 07:34:47.318   503  1580 V SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED took to complete: 0ms
+12-17 07:34:47.318   503  1580 D SystemServerTiming: isUserUnlocked-USER_SYSTEM
+12-17 07:34:47.318   503  1580 V SystemServerTiming: isUserUnlocked-USER_SYSTEM took to complete: 0ms
+12-17 07:34:47.318   503  1580 V SystemServerTiming: getUserSwitchability-0 took to complete: 1ms
+12-17 07:34:47.319   503  1580 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-17 07:34:47.349   797   797 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 07:34:47.359   797   797 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 07:34:47.359   797   797 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 07:34:47.359   797   797 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 07:34:47.367   797   797 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 07:34:47.368   797   797 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 07:34:47.368   797   797 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 07:34:47.387   797   866 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 07:34:47.387   797   866 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 07:34:47.387   797   866 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 07:34:47.388   797   866 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 07:34:47.390   797   866 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 07:34:47.390   797   866 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 07:34:47.400   797   797 W FrameTracker: Missed App frame:UNKNOWN: 88, 8143, 433481744, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Expand>
+12-17 07:34:47.409   797   797 W FrameTracker: Missed SF frame:UNKNOWN: 88, 8143, 433481744, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Expand>
+12-17 07:34:47.409   797   797 W FrameTracker: Missed App frame:UNKNOWN: 74, 8166, 466877276, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Expand>
+12-17 07:34:47.409   797   797 W FrameTracker: Missed SF frame:UNKNOWN: 74, 8166, 466877276, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Expand>
+12-17 07:34:47.409   797   848 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-0 - not enough time since last trigger
+12-17 07:34:48.036   503  1580 D WifiNl80211Manager: Scan result ready event
+12-17 07:34:48.036   503  1580 D WifiNative: Scan result ready event
+12-17 07:34:48.859  2882  2882 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 07:34:48.859  2882  2882 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 07:34:48.873   133   133 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 07:34:49.068     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-17 07:34:48.873  2882  2883 I Gralloc4: mapper 4.x is not supported
+12-17 07:34:49.071   797   797 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 07:34:49.087   388   388 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-17 07:34:49.090   797   871 D EGL_emulation: app_time_stats: avg=448.87ms min=42.81ms max=1690.36ms count=5
+12-17 07:34:49.110   797   871 D EGL_emulation: app_time_stats: avg=1863.42ms min=1863.42ms max=1863.42ms count=1
+12-17 07:34:49.116   503  1580 I ImeTracker: com.spendring.app:e94ed5c3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-17 07:34:49.116   503  1580 I ImeTracker: com.spendring.app:e94ed5c3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 07:34:49.128   797   871 D EGL_emulation: app_time_stats: avg=939.50ms min=66.15ms max=1812.85ms count=2
+12-17 07:34:49.139   380   380 I android.hardware.power-service.example: Power isModeSupported: 6
+12-17 07:34:49.346     0     0 I logd    : logdr: UID=0 GID=0 PID=2890 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
